@@ -1,1 +1,1 @@
-# Milkqualitypredictionfinal
+# Milkqualitypredictionfinal Implemented real-time sensor data acquisition using Arduino (pH, MQ-7 sensors), performed feature extraction, and applied machine learning models (Random Forest, XGBoost, SVM) in Python for milk freshness classification, IoT-based monitoring, and food quality assurance.
